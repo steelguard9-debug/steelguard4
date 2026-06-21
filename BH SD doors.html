@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BH SD doors - Steel Guard</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: #f8fafc;
+    color: #334155;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+header h1{
+    font-size: 42px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+header p{
+    margin-top: 12px;
+    font-size: 19px;
+    color: #cbd5e1;
+    font-weight: 300;
+}
+
+/* FOOTER */
+
+footer{
+    background:#1e293b;
+    color:#94a3b8;
+    text-align:center;
+    padding:35px 20px;
+    margin-top:60px;
+    border-top: 4px solid #0ea5e9;
+}
+
+footer p{
+    margin:6px 0;
+    font-size: 15px;
+}
+
+
+/* BACK BUTTON */
+.back{
+    display: inline-block;
+    margin: 30px 0 10px 10%;
+    padding: 12px 24px;
+    background: #334155;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.back:hover{
+    background: #d97706;
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+}
+
+/* CONTAINER & ABOUT SECTION */
+.container{
+    padding: 20px 10% 60px;
+}
+
+.about-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+    border-left: 5px solid #d97706;
+}
+
+.about-box h2 {
+    color: #1e293b;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.about-box p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #64748b;
+}
+
+.title{
+    text-align: center;
+    font-size: 36px;
+    color: #1e293b;
+    margin-bottom: 40px;
+    font-weight: 700;
+    position: relative;
+}
+
+.title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #d97706;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* GRID */
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* CARDS */
+.card{
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.card img{
+    width: 100%;
+    height: 380px;
+    object-fit: contain;
+    background: #ffffff;
+    padding: 15px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.card h3{
+    text-align: center;
+    padding: 15px 10px 5px;
+    color: #1e293b;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.card p{
+    text-align: center;
+    padding: 0 20px 15px;
+    font-size: 14px;
+    color: #64748b;
+    flex-grow: 1;
+}
+
+/* PRICE & BUTTONS */
+.price-btn{
+    display: block;
+    margin: 0 auto 20px;
+    padding: 12px;
+    width: 80%;
+    border-radius: 6px;
+    background: #1e293b;
+    color: white;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.price-btn:hover{
+    background: #d97706;
+}
+
+.price{
+    text-align: center;
+    margin: 0 auto 20px;
+    background: #f1f5f9;
+    color: #1e293b;
+    padding: 12px;
+    width: 80%;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px dashed #cbd5e1;
+}
+
+.hidden{
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>STEEL GUARD</h1>
+    <p>BH SD doors Collection</p>
+</header>
+
+<a href="STEEL_GUARD.html" class="back">⬅ Back to Home</a>
+
+<div class="container">
+ <section class="about-box">
+        <h2>About The Collection</h2>
+        <p>The SD BH series features a single steel door equipped
+with a sleek bar handle, offering both style and ease of
+use. Available in 1080 mm and 1200 mm sizes, these
+doors are primarily designed for main entrances,
+providing a clean, modern look with reliable
+functionality. The SD BH series combines durability,
+elegance, and simplicity, making it a popular choice for
+residential front doors.</p>
+    </section>
+
+    <h2 class="title">BH SD doors</h2>
+
+    <div class="grid">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="C:\Users\jeeva\Downloads\New folder\BH SD\5HD 95.png">
+            <h3> HD 95 </h3>
+            <p>Strong BH SD Door </p>
+            <button class="price-btn" onclick="togglePrice(this)">Door details </button>
+            <div class="price hidden">Size-1080 SDBH </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="C:\Users\jeeva\Downloads\New folder\BH SD\5HD 50.png">
+            <h3> HD 50 </h3>
+            <p>Strong BH SD Door</p>
+            <button class="price-btn" onclick="togglePrice(this)">Door details</button>
+            <div class="price hidden">Size-1200 SDBD</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="C:\Users\jeeva\Downloads\New folder\BH SD\5HD 77.png">
+            <h3> HD 77 </h3>
+            <p>Strong BH SD Door</p>
+            <button class="price-btn" onclick="togglePrice(this)">Door details</button>
+            <div class="price hidden">Size-1080 SDBD</div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <img src="C:\Users\jeeva\Downloads\New folder\BH SD\5HD 90.png">
+            <h3> HD 90 </h3>
+            <p>Strong BH SD Door</p>
+            <button class="price-btn" onclick="togglePrice(this)">Door details</button>
+            <div class="price hidden">Size-1080 SDBH</div>
+        </div>
+
+       
+        <!-- Card 5 -->
+        <div class="card">
+            <img src="C:\Users\jeeva\Downloads\New folder\BH SD\5HD 24.png">
+            <h3> HD 24 </h3>
+            <p>Strong BH SD Door</p>
+            <button class="price-btn" onclick="togglePrice(this)">Door details</button>
+            <div class="price hidden">Size-1080 SDBH</div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card">
+            <img src="C:\Users\jeeva\Downloads\New folder\BH SD\5HD 91.png">
+            <h3> HD 91 </h3>
+            <p>Strong BH SD Door</p>
+            <button class="price-btn" onclick="togglePrice(this)">Door details</button>
+            <div class="price hidden">Size-1080 SDBH</div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="card">
+            <img src="C:\Users\jeeva\Downloads\New folder\BH SD\5HD 23.png">
+            <h3> HD 23 </h3>
+            <p>Strong BH SD Door</p>
+            <button class="price-btn" onclick="togglePrice(this)">Door details</button>
+            <div class="price hidden">Size-1080 SDBH</div>
+        </div>
+
+        
+  </div>
+</div>
+
+<script>
+function togglePrice(btn){
+    let priceBox = btn.nextElementSibling;
+
+    if(priceBox.style.display === "block"){
+        priceBox.style.display = "none";
+        btn.innerText = "Door details";
+    } else {
+        priceBox.style.display = "block";
+        btn.innerText = "Hide Details";
+    }
+}
+</script>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 STEEL GUARD WINDOWS and DOORS
+    </p>
+
+    <p>
+        Premium Manufacturing Company
+    </p>
+
+</footer>
+
+
+</body>
+</html>Luxury doors
